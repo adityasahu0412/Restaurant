@@ -1,5 +1,5 @@
 ## Restaurant Booking:</br>
-Welcome to the MERN Restaurant Booking project! This application provides a user-friendly platform for customers to reserve tables at our restaurant online. Built with the MERN stack (React.js), it combines powerful technologies to deliver a seamless dining experience.</br>
+Welcome to the Restaurant Booking project! This application provides a user-friendly platform for customers to reserve tables at our restaurant online. Built with the (React.js), it combines powerful technologies to deliver a seamless dining experience.</br>
 
 
 ##Features:</br>
