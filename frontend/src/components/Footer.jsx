@@ -5,16 +5,16 @@ const Footer = () => {
     <footer>
       <div className="container">
         <div className="banner">
-          <div className="left"> 🅝🅔🅔🅡🅐🅙</div>
+          <div className="left"> 🅰️Dℹ️✝️Y🅰️ </div>
           <div className="right">
-            <p>Patel Chowk , Nainital , Uttarakhand</p>
+            <p>BTM Layout , Bangalore , Karnataka</p>
             <p>Open: 10:00 AM - 11:00 PM</p>
-            <p>Mob : 0000000000</p>
+            <p>Mob : 9589766444</p>
           </div>
         </div>
         <div className="banner">
           <div className="left">
-            <p>Developed with ❤️ By  𐓣౿౿𝗋ɑʝ </p>
+            <p>Developed with ❤️ By Aditya </p>
           </div>  
            
         </div>
